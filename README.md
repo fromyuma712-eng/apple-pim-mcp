@@ -1,6 +1,10 @@
 # apple-pim-mcp
 
 [![test](https://github.com/fromyuma712-eng/apple-pim-mcp/actions/workflows/test.yml/badge.svg)](https://github.com/fromyuma712-eng/apple-pim-mcp/actions/workflows/test.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+![platform: macOS](https://img.shields.io/badge/platform-macOS-lightgrey.svg)
+
+日本語 | [English](README.en.md)
 
 macOS の「リマインダー」と「メモ」を、MCP（Model Context Protocol）対応の AI クライアント（Claude Code など）から読み書きするためのローカル MCP サーバー。1ファイル・Python 標準ライブラリのみで、通信は標準入出力（stdio）だけを使う。
 
@@ -43,6 +47,10 @@ MCP クライアントの設定（`mcpServers`）に次を加える。パスは�
 ## 確認
 
 作者の Mac（macOS）で8つの道具すべてを実機で試した。CI（GitHub Actions）では構文検査のみを行う（リマインダーとメモは CI の環境に無いため）。
+
+## 貢献
+
+不具合の報告と提案は [CONTRIBUTING.md](CONTRIBUTING.md)、脆弱性の報告は [SECURITY.md](SECURITY.md) を見てください。変更の経緯は [CHANGELOG.md](CHANGELOG.md) にあります。
 
 ## AI の使用について
 
